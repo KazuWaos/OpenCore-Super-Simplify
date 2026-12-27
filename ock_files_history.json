@@ -1,0 +1,56 @@
+[
+    {
+        "product_name": "AppleMCEReporterDisabler",
+        "id": 738162736,
+        "url": "https://github.com/acidanthera/bugtracker/files/3703498/AppleMCEReporterDisabler.kext.zip",
+        "sha256": null
+    },
+    {
+        "product_name": "Lilu",
+        "id": 470824912,
+        "url": "https://github.com/dortania/build-repo/releases/download/Lilu-05001c3/Lilu-1.7.3-RELEASE.zip",
+        "sha256": "3fd1655c5664032f9b35ccceb8dd7dd4576b126bdbf2efa846b264ddbf014c19"
+    },
+    {
+        "product_name": "NVMeFix",
+        "id": 470832175,
+        "url": "https://github.com/dortania/build-repo/releases/download/NVMeFix-de71dd7/NVMeFix-1.1.4-RELEASE.zip",
+        "sha256": "f9d04f2cf90211093baf9f0ed6c47adf9d92eb682d687084d2f1a948ad285e4c"
+    },
+    {
+        "product_name": "NullEthernet",
+        "id": 182736492,
+        "url": "https://web.archive.org/web/20170915000000id_/https://bitbucket.org/RehabMan/os-x-null-ethernet/downloads/RehabMan-NullEthernet-2016-1220.zip",
+        "sha256": "a516d98e2a0c901dd6fe1b3be0b1415dc0b71f9d1c336c07bb67068b074ec4d2"
+    },
+    {
+        "product_name": "OpenCorePkg",
+        "id": 941538301,
+        "url": "https://github.com/lzhoang2801/OpenCorePkg/releases/download/1.0.9/OpenCore-1.0.9-RELEASE.zip",
+        "sha256": "941538d301d5b7d969018ed70722feb45370dc657fca0df71527e15513ec1262"
+    },
+    {
+        "product_name": "RestrictEvents",
+        "id": 232065220,
+        "url": "https://github.com/dortania/build-repo/releases/download/RestrictEvents-9265e78/RestrictEvents-1.1.7-RELEASE.zip",
+        "sha256": "e5a8c15adeba9251be2709899214fe7fd847f6d38fca6c09adb65e9b2af64f0a"
+    },
+    {
+        "product_name": "USBToolBox",
+        "id": 359051316,
+        "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip",
+        "sha256": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07"
+    },
+    {
+        "product_name": "VirtualSMC",
+        "id": 470846329,
+        "url": "https://github.com/dortania/build-repo/releases/download/VirtualSMC-ebea726/VirtualSMC-1.3.9-RELEASE.zip",
+        "sha256": "362025aefa86a2130458475d5cad72cf64e1d67a3f40d5221b7d15ec6a13c523"
+    },
+    {
+        "product_name": "WhateverGreen",
+        "id": 470848296,
+        "url": "https://github.com/dortania/build-repo/releases/download/WhateverGreen-17a7874/WhateverGreen-1.7.2-RELEASE.zip",
+        "sha256": "51d6b1bb19cf70c7de4426dec082944ca55e96f75f6d2e6ba6fd22c533d1dc45"
+    }
+]
