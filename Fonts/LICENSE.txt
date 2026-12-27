@@ -1,0 +1,14 @@
+SF Pro fonts
+============
+
+The font files in this folder were copied from the SF Pro Fonts package installed
+on macOS (downloaded from Apple's developer typography page as SF-Pro.dmg):
+
+  SF-Pro-Text-Regular.otf
+  SF-Pro-Text-Bold.otf
+  SF-Pro-Display-Regular.otf
+  SF-Pro-Display-Bold.otf
+
+The assistant registers these files at startup to use SF Pro for its interface.
+SF Pro is a trademark of Apple Inc. Use of these fonts is subject to Apple's
+license terms for the SF Pro Fonts package.
